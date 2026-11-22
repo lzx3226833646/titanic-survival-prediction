@@ -1,0 +1,17 @@
+# Kaggle data and generated prediction files
+/data/
+/outputs/
+*.csv
+
+# Local environments and notebook caches
+/.venv/
+/venv/
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+/.vscode/
+.DS_Store
+Thumbs.db
